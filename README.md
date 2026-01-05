@@ -48,8 +48,8 @@ Currently a **Computer Science student at Adamjee Govt Science College**, passio
 
 ---
 
-## 📈 GitHub Stats
-![Tabish's GitHub stats](https://github-readme-stats.vercel.app/api?username=tabish-shamsi&show_icons=true&theme=radical)
+## 📈 GitHub Profile
+[![GitHub Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tabish-shamsi&theme=radical)](https://github.com/tabish-shamsi)
 
 ---
 
